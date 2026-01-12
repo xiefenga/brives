@@ -1,6 +1,8 @@
 import '~/styles/globals.css'
 
-import { type Metadata } from 'next'
+import Providers from './providers'
+
+import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'brives',
@@ -10,8 +12,10 @@ export const metadata: Metadata = {
 
 const RootLayout = ({ children }: Readonly<{ children: React.ReactNode }>) => {
   return (
-    <html lang="en">
-      <body>{children}</body>
+    <html suppressHydrationWarning lang="en">
+      <body>
+        <Providers>{children}</Providers>
+      </body>
     </html>
   )
 }

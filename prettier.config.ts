@@ -5,4 +5,5 @@ export default {
   plugins: ['prettier-plugin-tailwindcss'],
   semi: false,
   singleQuote: true,
+  printWidth: 180,
 } satisfies Config & PluginOptions
